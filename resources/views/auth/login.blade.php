@@ -277,6 +277,24 @@
                 font-size: 0.9rem;
             }
         }
+
+        .features-list {
+            margin-top: 3rem;
+            text-align: left;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .feature-item i {
+            margin-right: 1rem;
+            font-size: 1.5rem;
+            opacity: 0.9;
+        }
     </style>
 </head>
 <body>
@@ -286,6 +304,25 @@
             <div class="login-brand">
                 <img src="{{ asset('images/logo.png') }}" alt="Green Apple Technologies" class="login-brand-logo">
                 <p>Streamline your project management with powerful task tracking and team collaboration</p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Kanban board with drag & drop</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Role-based access control</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Real-time task management</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Comprehensive reporting</span>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -293,7 +330,7 @@
         <div class="login-right">
             <div class="login-form-container">
                 <div class="login-form-header">
-                    <h2>Welcome</h2>
+                    <h2>Welcome Back</h2>
                     <p>Please sign in to your account</p>
                 </div>
 
